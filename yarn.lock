@@ -3419,7 +3419,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vue/devtools-api@npm:^6.0.0-beta.11, @vue/devtools-api@npm:^6.6.4":
+"@vue/devtools-api@npm:^6.6.4":
   version: 6.6.4
   resolution: "@vue/devtools-api@npm:6.6.4"
   checksum: 10c0/0a993ae23618166e1bee5a7c14cebd8312752b93c143cbdd48fb2d0f7ade070d0e6baf757cd920d4681fef8f9acf29515162160f38cc7410f9a684d2df21b6de
@@ -7722,7 +7722,6 @@ __metadata:
     jsdom: "npm:^26.1.0"
     lodash: "npm:^4.18.1"
     nuxt: "npm:^4.4.7"
-    nuxt3-vuex-module: "npm:^1.1.0"
     pinia: "npm:^3.0.4"
     pinia-plugin-persistedstate: "npm:^4.7.1"
     playwright: "npm:^1.54.1"
@@ -7738,15 +7737,6 @@ __metadata:
     vuetify: "npm:^3.7.4"
   languageName: unknown
   linkType: soft
-
-"nuxt3-vuex-module@npm:^1.1.0":
-  version: 1.1.2
-  resolution: "nuxt3-vuex-module@npm:1.1.2"
-  dependencies:
-    vuex: "npm:^4.0.2"
-  checksum: 10c0/bec315322b3cbc75a081d54a91dc7cd309e179f9c313a805c969237cc1da1a2ff1e88e6f79b82ed8167b7c9b79d9532e2d65efb131253592a280a219f31573da
-  languageName: node
-  linkType: hard
 
 "nuxt@npm:^4.4.7":
   version: 4.5.1
@@ -11016,17 +11006,6 @@ __metadata:
     webpack-plugin-vuetify:
       optional: true
   checksum: 10c0/74d04a31317ffc7d492e86ad828aaf541d3006952d51304e09c4bf90684468699d4f1def6be469c6edc156df04e66739324d86051fd1024f4cad10c9e59edae3
-  languageName: node
-  linkType: hard
-
-"vuex@npm:^4.0.2":
-  version: 4.1.0
-  resolution: "vuex@npm:4.1.0"
-  dependencies:
-    "@vue/devtools-api": "npm:^6.0.0-beta.11"
-  peerDependencies:
-    vue: ^3.2.0
-  checksum: 10c0/33605e6d8731cfa064933727a199039db474cb36e1a9178a2c31f21c3d9c04e7800d70f4b5115986cb5995761c7320faaab512e9ba35d019ae4f657c25bb7fdb
   languageName: node
   linkType: hard
 
