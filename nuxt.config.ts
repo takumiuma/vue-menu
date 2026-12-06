@@ -29,7 +29,8 @@ export default defineNuxtConfig({
     transpile: ['vuetify'],
   },
   nitro: {
-    preset: 'github_pages',
+    // 既定は GitHub Pages（デモ版）。Cloud Run 用の同一オリジン配信では NITRO_PRESET=static を指定する
+    preset: process.env.NITRO_PRESET || 'github_pages',
   },
   vite: {
     vue: {
