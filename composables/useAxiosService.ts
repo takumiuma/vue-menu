@@ -47,8 +47,15 @@ const convertKeysToSnakeCase = (obj: unknown): unknown => {
   return obj
 }
 
+/**
+ * APIのベースURL
+ * - 未指定: ローカル開発用の http://localhost:8080
+ * - 空文字: 同一オリジン配信（Cloud Run で API とフロントを一緒に配信する場合）
+ */
+const apiBaseUrl: string = import.meta.env.VITE_API_BASE_URL ?? 'http://localhost:8080'
+
 const instance = axios.create({
-  baseURL: 'http://localhost:8080',
+  baseURL: apiBaseUrl,
 })
 
 /*
