@@ -18,7 +18,11 @@ jobs:
     #   github.event.pull_request.user.login == 'new-developer' ||
     #   github.event.pull_request.author_association == 'FIRST_TIME_CONTRIBUTOR'
 
-    runs-on: ubuntu-latest
+    # Dependabot 起動の実行は claude-code-action が bot として拒否し、
+    # secrets も渡されないためスキップする
+    if: github.actor != 'dependabot[bot]'
+
+    runs-on: ubuntu-${{ vars.UBUNTU_VERSION }}
     permissions:
       contents: read
       pull-requests: write

@@ -12,6 +12,20 @@ https://takumiuma.github.io/vue-menu/
 ## 自動デプロイについて
 GitHub Actionsで`.github/workflows/deploy-pages.yml` が `master` への push を契機に `yarn generate` を実行し、`.output/public` を GitHub Pagesへデプロイします。
 
+## 非公開の本番環境（Cloud Run）について
+
+本番環境は [go-menu-api](https://github.com/takumiuma/go-menu-api) の Dockerfile でこのリポジトリをビルドし、API と同じ Cloud Run サービスから同一オリジンで配信します（IAP で保護）。
+その際は次の環境変数でビルドを切り替えます。
+
+| 環境変数 | 用途 | 既定値 |
+| --- | --- | --- |
+| `NITRO_PRESET` | Nitro のビルドプリセット。Cloud Run 用は `static` | `github_pages` |
+| `VITE_API_BASE_URL` | API のベース URL。同一オリジン配信では空文字 | `http://localhost:8080` |
+
+```bash
+NITRO_PRESET=static VITE_API_BASE_URL= yarn generate
+```
+
 ## ローカル開発
 
 依存関係をインストールして開発サーバーを起動します。
